@@ -1,8 +1,8 @@
 public class KMP {
 
-    // Method to build LPS array
+    
     void computeLPS(String pattern, int[] lps) {
-        int len = 0;  // length of previous longest prefix suffix
+        int len = 0;  
         int i = 1;
         lps[0] = 0;
 
@@ -22,7 +22,7 @@ public class KMP {
         }
     }
 
-    // KMP search method
+   
     void search(String text, String pattern) {
         int n = text.length();
         int m = pattern.length();
@@ -30,8 +30,13 @@ public class KMP {
         int[] lps = new int[m];
         computeLPS(pattern, lps);
 
-        int i = 0; // index for text
-        int j = 0; // index for pattern
+        int i = 0; 
+
+        
+        int j = 0; 
+
+
+        
 
         while (i < n) {
             if (text.charAt(i) == pattern.charAt(j)) {
